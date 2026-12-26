@@ -2,6 +2,8 @@
 
 **Drop photos. Get them small and clean.**
 
+▶ **[Watch the 30-second video](https://youtube.com/shorts/8Z7ZYdMOI_U)**
+
 ![dropkit with two photos, one had its location removed](site/preview.png)
 
 **[Open dropkit in your browser](https://lxap-dev.github.io/dropkit/)**, nothing to install, works on phones.

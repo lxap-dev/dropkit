@@ -1,0 +1,27 @@
+{
+  "name": "dropkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Convert photos, shrink them under a size limit, remove GPS data and make a PDF, all in your browser.",
+  "keywords": [
+    "image-converter",
+    "image-compression",
+    "exif",
+    "privacy",
+    "pdf",
+    "webp",
+    "offline",
+    "browser"
+  ],
+  "license": "MIT",
+  "author": "Lxap",
+  "homepage": "https://lxap-dev.github.io/dropkit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxap-dev/dropkit.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

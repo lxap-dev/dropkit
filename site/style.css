@@ -14,4 +14,4 @@
 .leak::before { content: "Removed: "; color: #a83200; }
 .sizes { text-align: right; font-variant-numeric: tabular-nums; }
 .sizes b { display: block; font-size: 1.375rem; letter-spacing: -.02em; }
-@media (max-width: 640px) { #list li { grid-template-columns: 3.5rem minmax(0, 1fr) auto; } #list img { width: 3.5rem; height: 3.5rem; } #list button { grid-column: 2 / -1; } }
+@media (max-width: 640px) { #list li { grid-template-columns: 4.5rem minmax(0, 1fr) auto; gap: .5rem 1rem; } #list .sizes { grid-area: 2 / 2; text-align: left; } #list .sizes b { display: inline; margin-right: .4em; } #list button { grid-area: 2 / 3; } }
